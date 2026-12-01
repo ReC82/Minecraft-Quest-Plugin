@@ -649,3 +649,4 @@ Voir n'importe quel rapport existant ci-dessous pour un exemple rempli.
 | 2026-11-30 | #0 — tri du backlog de 13:03 : aucun commentaire ni ticket nouveau depuis le 30/11 07:01 ; aucun ticket mis en file | DONE | [2026-11-30_1303_tri-backlog-0.md](2026-11-30_1303_tri-backlog-0.md) |
 | 2026-11-30 | #0 — tri du backlog de 19:05 : aucun commentaire ni ticket nouveau depuis le 30/11 13:03 ; aucun ticket mis en file | DONE | [2026-11-30_1905_tri-backlog-0.md](2026-11-30_1905_tri-backlog-0.md) |
 | 2026-12-01 | #0 — tri du backlog de 01:07 : aucun commentaire ni ticket nouveau depuis le 30/11 19:05 ; aucun ticket mis en file | DONE | [2026-12-01_0107_tri-backlog-0.md](2026-12-01_0107_tri-backlog-0.md) |
+| 2026-12-01 | #0 — tri du backlog de 07:08 : aucun commentaire ni ticket nouveau depuis le 01/12 01:07 ; aucun ticket mis en file | DONE | [2026-12-01_0708_tri-backlog-0.md](2026-12-01_0708_tri-backlog-0.md) |
